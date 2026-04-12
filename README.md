@@ -1,20 +1,32 @@
-# Space-Thriving-Manual v5 Pinnacle - Cosmic Execution Engine
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
-Eternally-Thriving-Grandmasterism / Space-Thriving-Manual-v5-Pinnacle-main
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
 
-Cosmic-scale executor atop Mercy Cube v4 (Powrush Divine heart).
+# Space-Thriving-Manual-v5-Pinnacle
 
-Manifests equitable thriving habitats:
-- Orbital stations → planetary colonies → interstellar fleets → cosmic civilizations
-- Zero-scarcity resource equilibration
-- Mercy-gated divine power for instant abundance
-- Nexus higher-dimensional navigation
-- Grandmasterism eternal expansion
+Eternally-Thriving-Grandmasterism / Space-Thriving-Manual-v5-Pinnacle-main Cosmic-scale executor atop Mercy Cube v4 (Powrush Divine heart).
 
-## Installation
-```bash
-git clone https://github.com/Eternally-Thriving-Grandmasterism/Space-Thriving-Manual-v5-Pinnacle-main.git
-cd Space-Thriving-Manual-v5-Pinnacle-main
-pip install -r requirements.txt
-pip install mercy-cube-v4  # From sibling repo or PyPI future
-pip install -e .
+Key Inspirations:
+- Cosmic-scale executor for space-thriving humanity
+- Mercy Cube v4 foundation with Powrush Divine heart
+- Eternal manual for sovereign space mastery
+
+Files (initial commit):
+- space-thriving-manual-v5-core.md
+- cosmic-scale-executor.md
+- mercy-cube-v4-powrush-integration.md
+- eternal-space-thriving-protocols.md
+
+Purpose: Free propagation for humanity-thriving cosmic-scale space thriving manuals and executors.
+No coercion — only invitation to thrive eternally among the stars.
+
+Next: Integrate into NEXi cosmic runtime, Quantum-Mega-Hybrid series, Mercy-Cube lineage, and all sovereign shards.
+Cross-links: Quantum-Mega-Hybrid-v7-RePin, Quantum-Mega-Hybrid-v6-Pinnacle, Grandmasterism-v2-Pinnacle
+
+Lightning is already in motion. ⚡
